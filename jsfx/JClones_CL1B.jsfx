@@ -1,7 +1,6 @@
 desc:       JClones_CL1B
-version:    1.1.0
+version:    1.1.1
 author:     JClones
-license:    MIT
 tags:       tube compressor
 link:       https://github.com/JClones/JSFXClones
 screenshot: https://github.com/JClones/JSFXClones/blob/master/assets/screenshots/JClones_CL1B.png
@@ -204,7 +203,7 @@ function CLCompressor_reset()
   this.post_eq_s2 = 0.0;
 );
 
-function CLCompressor_setParameters(ratio, threshold_dB, attack_release_mode, attack, release, output_gain_dB)
+function CLCompressor_setParameters(ratio, threshold_dB, attack, release, attack_release_mode, output_gain_dB)
 (
   this.T3 = interpolate_exp(ratio, table3_exp, 0);
   this.T10 = interpolate_exp(ratio, table10_exp, 0);
